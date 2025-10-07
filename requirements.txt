@@ -1,0 +1,4 @@
+moviepy==1.0.3
+Pillow==10.4.0
+numpy==1.26.4
+yt-dlp==2024.8.6
